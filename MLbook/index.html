@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Machine Learning with R and Python</title>
+  <meta name="description" content="Online textbook companion for Machine Learning with R and Python by Yousif Alyousifi — Fit, Generalize, Explain.">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand"><span class="brand-marker">λ</span>R × Python</a>
+      <nav class="nav">
+        <a href="#contents">Chapters</a>
+        <a href="slides.html">Slides</a>
+        <a href="course.html">Video course</a>
+        <a href="quizzes.html">Quizzes</a>
+        <a href="code.html">Code</a>
+        <a href="#author">Author</a>
+        <a href="study.html">Start reading →</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-eyebrow">Online textbook companion</div>
+      <h1>Machine Learning<br><em>with</em> R &amp; Python</h1>
+      <p class="hero-sub">Classical machine learning and deep learning basics, from foundations to interpretability — worked in parallel in R and Python.</p>
+      <p class="hero-authors">Yousif Alyousifi</p>
+      <div class="cta-row">
+        <a href="study.html" class="btn btn-primary">Browse all chapters</a>
+        <a href="course.html" class="btn btn-secondary">Watch the video course →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="container">
+      <div class="principle-label">One organising principle</div>
+      <p class="principle-text">Start with the learning problem. Then choose the data split, model family, loss, and code.</p>
+      <p class="principle-arrow">fit <em>→</em> generalize <em>→</em> explain</p>
+    </div>
+  </section>
+
+  <section class="chapters-section" id="contents">
+    <div class="container">
+      <div class="section-label">Contents</div>
+      <h2 class="section-title">Fourteen chapters</h2>
+      <p class="section-lede">Every chapter uses the same reading structure: guide, core concepts, methods and formulas, empirical case, diagnostics, extensions, and exercises with paired R and Python code.</p>
+
+      <div class="part-block">
+        <div class="part-header">
+          <span class="part-number">I</span>
+          <span class="part-title">Foundations</span>
+        </div>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="chapter.html?chapter=01">
+            <div class="chapter-num">01</div>
+            <div class="chapter-title">Introduction</div>
+            <div class="chapter-sub">The ML question, data, and workflow</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=02">
+            <div class="chapter-num">02</div>
+            <div class="chapter-title">Bias, variance, and overfitting</div>
+            <div class="chapter-sub">Loss functions, generalization, decomposition</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=03">
+            <div class="chapter-num">03</div>
+            <div class="chapter-title">Resampling &amp; evaluation</div>
+            <div class="chapter-sub">Cross-validation, metrics, class imbalance</div>
+          </a>
+        </div>
+      </div>
+
+      <div class="part-block">
+        <div class="part-header">
+          <span class="part-number">II</span>
+          <span class="part-title">Linear &amp; regularized methods</span>
+        </div>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="chapter.html?chapter=04">
+            <div class="chapter-num">04</div>
+            <div class="chapter-title">Linear &amp; polynomial regression</div>
+            <div class="chapter-sub">OLS, basis expansions, interactions</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=05">
+            <div class="chapter-num">05</div>
+            <div class="chapter-title">Regularization</div>
+            <div class="chapter-sub">Ridge, Lasso, Elastic Net</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=06">
+            <div class="chapter-num">06</div>
+            <div class="chapter-title">Logistic regression &amp; classification</div>
+            <div class="chapter-sub">Log-loss, ROC/AUC, calibration</div>
+          </a>
+        </div>
+      </div>
+
+      <div class="part-block">
+        <div class="part-header">
+          <span class="part-number">III</span>
+          <span class="part-title">Flexible &amp; tree-based methods</span>
+        </div>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="chapter.html?chapter=07">
+            <div class="chapter-num">07</div>
+            <div class="chapter-title">Trees, bagging, random forests</div>
+            <div class="chapter-sub">Recursive partitioning, out-of-bag</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=08">
+            <div class="chapter-num">08</div>
+            <div class="chapter-title">Gradient boosting</div>
+            <div class="chapter-sub">XGBoost, LightGBM, CatBoost</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=09">
+            <div class="chapter-num">09</div>
+            <div class="chapter-title">Support vector machines</div>
+            <div class="chapter-sub">Margins, kernels, soft margin</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=10">
+            <div class="chapter-num">10</div>
+            <div class="chapter-title">Neural networks &amp; deep learning</div>
+            <div class="chapter-sub">Feedforward nets, backprop, regularization</div>
+          </a>
+        </div>
+      </div>
+
+      <div class="part-block">
+        <div class="part-header">
+          <span class="part-number">IV</span>
+          <span class="part-title">Unsupervised learning &amp; synthesis</span>
+        </div>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="chapter.html?chapter=11">
+            <div class="chapter-num">11</div>
+            <div class="chapter-title">Clustering</div>
+            <div class="chapter-sub">k-means, hierarchical, silhouette</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=12">
+            <div class="chapter-num">12</div>
+            <div class="chapter-title">Dimensionality reduction</div>
+            <div class="chapter-sub">PCA, t-SNE, UMAP</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=13">
+            <div class="chapter-num">13</div>
+            <div class="chapter-title">Interpretability</div>
+            <div class="chapter-sub">Feature importance, SHAP, PDPs</div>
+          </a>
+          <a class="chapter-card" href="chapter.html?chapter=14">
+            <div class="chapter-num">14</div>
+            <div class="chapter-title">Workflow &amp; case studies</div>
+            <div class="chapter-sub">Reproducibility, deployment, capstone</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="author-section" id="author">
+    <div class="container">
+      <div class="author-card">
+        <div class="author-tag">Author</div>
+        <h3 class="author-name">Yousif Alyousifi</h3>
+        <p class="author-bio">
+          Postdoctoral researcher and applied statistician working across statistics, machine learning, and biomedical research. Nine years of university teaching, with active work in clinical prediction modeling and reproducible R/Python pipelines.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="companion">
+    <div class="container">
+      <h2>Read the method. <em>Run the example.</em></h2>
+      <p>Chapter-organised R and Python scripts, runnable notebooks, downloadable slides, and worked exercises with solutions.</p>
+      <a href="code.html" class="btn btn-secondary">Explore the code →</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand">Machine Learning with R and Python</div>
+        <div class="footer-tag">Online textbook companion</div>
+      </div>
+      <div class="footer-links">
+        <a href="README.html">About</a>
+        <a href="https://github.com/Abo85Mustafa/MLbook">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

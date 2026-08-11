@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter — Machine Learning with R and Python</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand"><span class="brand-marker">λ</span>R × Python</a>
+      <nav class="nav">
+        <a href="study.html">All chapters</a>
+        <a href="slides.html">Slides</a>
+        <a href="course.html">Video course</a>
+        <a href="quizzes.html">Quizzes</a>
+        <a href="code.html">Code</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="reader" id="reader">
+    <a href="study.html" class="reader-back">← All chapters</a>
+    <div id="chapter-body">
+      <p>Loading chapter…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand">Machine Learning with R and Python</div>
+        <div class="footer-tag">Structured online chapters with concepts, methods, cases, and code.</div>
+      </div>
+      <div class="footer-links">
+        <a href="study.html">All chapters ↑</a>
+        <a href="https://github.com/Abo85Mustafa/MLbook">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Load chapter content by ?chapter=NN
+    const params = new URLSearchParams(window.location.search);
+    const chapterNum = (params.get('chapter') || '01').padStart(2, '0');
+    const script = document.createElement('script');
+    script.src = `chapters/ch${chapterNum}.js`;
+    script.onload = () => {
+      if (window.chapterContent) {
+        document.getElementById('chapter-body').innerHTML = window.chapterContent;
+        document.title = `Chapter ${chapterNum} — Machine Learning with R and Python`;
+      }
+    };
+    script.onerror = () => {
+      document.getElementById('chapter-body').innerHTML =
+        `<h1>Chapter ${chapterNum}</h1><p class="text-muted">This chapter is not yet available. Return to <a href="study.html">the chapter list</a>.</p>`;
+    };
+    document.body.appendChild(script);
+  </script>
+
+</body>
+</html>
